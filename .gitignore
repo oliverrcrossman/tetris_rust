@@ -1,1 +1,8 @@
-/target
+# Rust build files
+/target/
+
+# Cache files
+**/CACHEDIR.TAG
+
+# macOS files
+.DS_Store
